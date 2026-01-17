@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fire Service Finder</title>
+    <link rel="stylesheet" href="fire.css">
+</head>
+<body>
+
+<header>
+    <h1>🔥 Fire Service Information</h1>
+
+    <div class="hotline-marquee">
+        <div class="hotline-track">
+            🚨 Emergency Hotline: 102 — Direct hotline for the Fire Service
+        </div>
+    </div>
+</header>
+
+
+<div class="form-container">
+   <select id="district" onchange="loadAreas()">
+    <option value="">Select District</option>
+</select>
+
+<select id="area" disabled>
+    <option value="">Select Area</option>
+</select>
+
+
+
+    <button onclick="searchFire()">OK</button>
+</div>
+
+<section id="results"></section>
+
+<script src="fire.js"></script>
+</body>
+</html>
